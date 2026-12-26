@@ -26,13 +26,13 @@ Developed for CENG420 – Lebanese International University.
 ## Project Screenshots
 
 ### Home Page
-![VELOX Home](screen/Screenshot_26-12-2026_235157_localhost.jpeg)
+![VELOX Home](screenshot/Screenshot_26-12-2026_235157_localhost.jpeg)
 
 ### Cars Page
-![VELOX Cars](screen/Screenshot_26-12-2026_235217_localhost.jpeg)
+![VELOX Cars](screenshot/Screenshot_26-12-2026_235217_localhost.jpeg)
 
 ### Booking Page
-![VELOX Booking](screen/Screenshot_26-12-2026_235253_localhost.jpeg)
+![VELOX Booking](screenshot/Screenshot_26-12-2026_235253_localhost.jpeg)
 
 ### Admin Dashboard
-![VELOX Admin](screen/Screenshot_26-12-2026_235637_localhost.jpeg)
+![VELOX Admin](screenshot/Screenshot_26-12-2026_235637_localhost.jpeg)
