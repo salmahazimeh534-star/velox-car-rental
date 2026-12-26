@@ -25,15 +25,14 @@ The purpose of this project is to demonstrate how front-end development, back-en
 Developed for CENG420 – Lebanese International University.
 ## Project Screenshots
 
-### Screenshot 1
-![VELOX Screenshot 1](screenshots/Screenshot_26-12-2026_235157_localhost.jpeg)
+### Home Page
+![VELOX Home](screen/Screenshot_26-12-2026_235157_localhost.jpeg)
 
-### Screenshot 2
-![VELOX Screenshot 2](screenshots/Screenshot_26-12-2026_235217_localhost.jpeg)
+### Cars Page
+![VELOX Cars](screen/Screenshot_26-12-2026_235217_localhost.jpeg)
 
-### Screenshot 3
-![VELOX Screenshot 3](screenshots/Screenshot_26-12-2026_235253_localhost.jpeg)
+### Booking Page
+![VELOX Booking](screen/Screenshot_26-12-2026_235253_localhost.jpeg)
 
-### Screenshot 4
-![VELOX Screenshot 4](screenshots/Screenshot_26-12-2026_235637_localhost.jpeg)
-
+### Admin Dashboard
+![VELOX Admin](screen/Screenshot_26-12-2026_235637_localhost.jpeg)
