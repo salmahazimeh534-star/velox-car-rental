@@ -25,7 +25,15 @@ The purpose of this project is to demonstrate how front-end development, back-en
 Developed for CENG420 – Lebanese International University.
 ## Project Screenshots
 
-![Screenshot 1](Screenshot_26-12-2026_235157_localhost.jpeg)
+## Project Screenshots
+
+![Screenshot 1](Screenshot_26-12-2026_235217_localhost.jpeg)
+
+![Screenshot 2](Screenshot_26-12-2026_235157_localhost.jpeg)
+
+![Screenshot 3](Screenshot_26-12-2026_235253_localhost.jpeg)
+
+![Screenshot 4](Screenshot_26-12-2026_235637_localhost.jpeg)
 
 ![Screenshot 2](Screenshot_26-12-2026_235217_localhost.jpeg)
 
